@@ -1,0 +1,71 @@
+# Build artifacts
+target/
+/target/
+/dist/
+dist/
+code/target/
+code/webui/dist/
+code/webui/node_modules/
+local/run/source_code/target/
+local/run/source_code/sandbox/font/target/
+local/run/source_code/sandbox/font/dist/
+local/sandbox/dist/
+local/host/bin/
+local/sandbox/bin/
+local/sandbox/web/
+.cargo/config.toml
+local/run/source_code/.cargo/config.toml
+
+# Four-zone runtime state, sockets & external/local secrets
+local/secrets/
+remote/secrets/
+local/run/state/
+local/run/var/
+remote/run/state/
+remote/run/var/
+backup/
+project.json
+sec_desc.json
+.cursor/
+
+# Runtime data & databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+files/
+worker_data/
+upload_config.json
+
+# Credentials & keys
+deploy.json
+.vscode/
+.vscode/sftp.json
+.idea/
+*.key
+*.pem
+*.p12
+*.env
+.env.*
+*.swp
+*.swo
+
+# OS & Python
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.log
+
+# Legacy backup & large/private POC content
+bak/
+code/humanaction/addr/utxo_addresses.set
+code/humanaction/pocs/pocinfo.json
+code/humanaction/pocs/targets/
+local/run/pocs/pocinfo.json
+local/run/pocs/targets/
+pocs/pocinfo.json
+pocs/targets/
+utxo_addresses.set

@@ -1,0 +1,17 @@
+[application]
+name = "easywallet-local-web"
+
+[web.app]
+title = "easyWallet — BTC Scanner"
+
+[web.watcher]
+reload_html = true
+watch_path = ["src", "assets"]
+
+[web.resource]
+style = []
+script = []
+
+[web.resource.dev]
+style = []
+script = []
